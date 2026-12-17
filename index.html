@@ -108,6 +108,6 @@ document.getElementById("themeToggle").addEventListener("click",()=>{document.bo
 const buttons=document.querySelectorAll(".filter-btn"),cards=document.querySelectorAll(".character-card");
 buttons.forEach(b=>b.addEventListener("click",()=>{buttons.forEach(x=>x.classList.remove("active"));b.classList.add("active");const s=b.dataset.season;cards.forEach(c=>c.style.display=(s==="all"||c.dataset.seasons.split(",").includes(s))?"":"none")}));
 const gallery=[["eda","Эда Йылдыз"],["serkan","Серкан Болат"],["aydan","Айдан Болат"],["ayfer","Айфер Йылдыз"],["engin","Энгин Сезгин"],["piril","Пырыл Байтекин"],["melo","Мело"],["seyfi","Сейфи Чичек"],["selin","Селин Атакан"],["ceren","Джерен Башар"],["ferit","Ферит Шимшек"],["kaan","Каан Карадаг"],["leyla","Лейла Хактан"],["alptekin","Альптекин Болат"],["figen","Фигян"]];
-document.getElementById("galleryGrid").innerHTML=gallery.map(([file,name])=>`<figure><img src="images/${file}.jpeg" alt="${name}" loading="lazy"><figcaption>${name}</figcaption></figure>`).join("");
+document.getElementById("galleryGrid").innerHTML=gallery.map(([file,name])=>`<figure><img src="images/${file}.${(["eda","serkan"].includes(file) ? "webp" : "jpeg")}" alt="${name}" loading="lazy"><figcaption>${name}</figcaption></figure>`).join("");
 </script>
 </body></html>

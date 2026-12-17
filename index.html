@@ -6,8 +6,8 @@
 <meta name="description" content="Сайт-справочник о турецком сериале «Постучись в мою дверь»">
 <title>Sen Çal Kapımı — Постучись в мою дверь</title>
 <style>
-:root{--bg:#fff9fa;--surface:#fff;--text:#302b35;--muted:#827984;--accent:#d77f9d;--blue:#86b9c9;--soft:#f8e9ef;--border:#f0dce5;--shadow:0 8px 30px #5a324610}
-body.dark{--bg:#191820;--surface:#25232e;--text:#f5edf3;--muted:#b6aab8;--accent:#e69ab5;--blue:#8fc5d6;--soft:#382b39;--border:#453746;--shadow:0 8px 30px #0003}
+:root{--bg:#f4fbff;--surface:#ffffff;--text:#20334a;--muted:#718397;--accent:#e58eae;--blue:#68b8d0;--soft:#eaf6fb;--border:#d9eaf1;--shadow:0 12px 32px #244a6014}
+body.dark{--bg:#142330;--surface:#1d3445;--text:#f2f8fb;--muted:#b5c8d4;--accent:#f0a3bf;--blue:#83cce0;--soft:#294556;--border:#35576a;--shadow:0 12px 32px #0004}
 *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
 body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;transition:.3s}
 a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
@@ -26,7 +26,7 @@ h1{font-size:clamp(38px,6vw,65px);line-height:1.1;margin-bottom:20px}.accent{col
 .hero p{color:var(--muted);max-width:570px;margin-bottom:25px}
 .btn{display:inline-block;padding:11px 22px;border-radius:30px;background:var(--accent);color:white;font-weight:700;border:2px solid var(--accent);margin:4px;transition:.2s}
 .btn:hover,.card:hover{transform:translateY(-4px)}.btn-outline{background:transparent;color:var(--accent)}
-.poster{min-height:390px;border:2px dashed var(--accent);border-radius:25px;background:var(--soft);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;box-shadow:var(--shadow)}
+.poster{min-height:390px;border:7px solid #fff;border-radius:28px;background:var(--soft);overflow:hidden;box-shadow:0 22px 55px #31566a30;padding:0;position:relative}.poster img{width:100%;height:100%;min-height:390px;object-fit:cover;display:block}.poster:after{content:"Sen Çal Kapımı ♡";position:absolute;left:0;right:0;bottom:0;padding:24px 12px 16px;text-align:center;color:#fff;font-size:23px;font-weight:800;letter-spacing:1px;background:linear-gradient(transparent,#102b46cc)}
 .poster-icon{font-size:75px}.poster strong{font-size:25px;color:var(--accent)}.poster span{color:var(--muted);font-size:13px;margin-top:8px}
 .section-title{text-align:center;font-size:34px;margin-bottom:10px}.section-subtitle{text-align:center;color:var(--muted);margin-bottom:40px}
 .grid,.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
@@ -41,25 +41,25 @@ h1{font-size:clamp(38px,6vw,65px);line-height:1.1;margin-bottom:20px}.accent{col
 .timeline-item h3{color:var(--accent);font-size:17px}.timeline-item p{color:var(--muted);font-size:14px}
 .filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:28px}.filter-btn.active{background:var(--accent);color:white;border-color:var(--accent)}
 .character-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.character-card{overflow:hidden}
-.character-photo{height:115px;background:linear-gradient(135deg,var(--soft),#86b9c944);display:grid;place-items:center;font-size:43px}
+.character-photo{height:210px;background:linear-gradient(135deg,var(--soft),#86b9c944);overflow:hidden}.character-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.character-card:hover .character-photo img{transform:scale(1.05)}
 .character-info{padding:16px}.character-info h3{font-size:17px}.actor-name{color:var(--accent);font-size:13px;font-weight:700;margin-bottom:8px}
 .character-info p{color:var(--muted);font-size:13px}.relations{margin-top:9px;padding-top:9px;border-top:1px solid var(--border);font-size:12px}
 .season-label{display:inline-block;margin-top:10px;color:var(--accent);background:var(--soft);padding:3px 9px;border-radius:15px;font-size:11px}
-.table-wrapper{overflow-x:auto;background:var(--surface);border-radius:16px;box-shadow:var(--shadow)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery-grid figure{margin:0;overflow:hidden;border-radius:20px;background:var(--surface);box-shadow:var(--shadow);border:1px solid var(--border)}.gallery-grid img{width:100%;height:245px;object-fit:cover;display:block;transition:transform .4s}.gallery-grid figure:hover img{transform:scale(1.04)}.gallery-grid figcaption{padding:12px 15px;color:var(--muted);font-size:13px}.table-wrapper{overflow-x:auto;background:var(--surface);border-radius:16px;box-shadow:var(--shadow)}
 table{width:100%;border-collapse:collapse;min-width:600px}th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--border)}th{background:var(--soft);color:var(--accent)}td{font-size:14px}td:last-child{color:var(--muted)}
 .quotes-grid,.facts-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.quote{padding:25px;border-left:4px solid var(--accent)}.quote p{font-size:19px;font-style:italic;margin-bottom:12px}.quote span{color:var(--accent);font-weight:700;font-size:13px}
 .fact{display:flex;gap:14px;padding:19px}.fact-number{color:var(--accent);font-size:24px;font-weight:800}.fact p{color:var(--muted);font-size:14px}
 footer{background:var(--surface);border-top:1px solid var(--border);padding:28px;text-align:center;color:var(--muted);font-size:13px}footer strong{color:var(--accent)}
-@media(max-width:950px){.character-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:950px){.character-grid{grid-template-columns:repeat(3,1fr)}.gallery-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.navbar{justify-content:center}.nav-links{order:3;width:100%;gap:9px}.nav-links a{font-size:11px}.hero-content{grid-template-columns:1fr;padding-top:45px;padding-bottom:45px}.poster{min-height:260px}.grid,.info-grid{grid-template-columns:repeat(2,1fr)}.character-grid{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}.section-title{font-size:28px}}
-@media(max-width:450px){.grid,.info-grid,.character-grid,.quotes-grid,.facts-grid{grid-template-columns:1fr}.section-title{font-size:25px}.season{padding:19px}.hero h1{font-size:39px}}
+@media(max-width:450px){.grid,.info-grid,.character-grid,.quotes-grid,.facts-grid,.gallery-grid{grid-template-columns:1fr}.gallery-grid img{height:230px}.section-title{font-size:25px}.season{padding:19px}.hero h1{font-size:39px}}
 </style>
 </head>
 <body>
 <header><nav class="navbar">
 <a class="logo" href="#home">Sen Çal Kapımı ♡</a>
 <div class="nav-links">
-<a href="#home">Главная</a><a href="#about">О сериале</a><a href="#plot">Сюжет</a><a href="#timeline">Таймлайн</a><a href="#characters">Герои</a><a href="#actors">Актёры</a><a href="#quotes">Цитаты</a><a href="#facts">Факты</a>
+<a href="#home">Главная</a><a href="#about">О сериале</a><a href="#gallery">Фото</a><a href="#plot">Сюжет</a><a href="#timeline">Таймлайн</a><a href="#characters">Герои</a><a href="#actors">Актёры</a><a href="#quotes">Цитаты</a><a href="#facts">Факты</a>
 </div>
 <button class="theme-btn" id="themeToggle">🌙 Тема</button>
 </nav></header>
@@ -69,7 +69,20 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:28px
 <h1>Постучись<br>в мою <span class="accent">дверь</span></h1>
 <p>Sen Çal Kapımı — история любви Эды Йылдыз и Серкана Болата, в которой случайная встреча, фиктивная помолвка и множество неожиданных событий меняют жизни двух совершенно разных людей.</p>
 <a href="#plot" class="btn">Читать сюжет</a><a href="#characters" class="btn btn-outline">Познакомиться с героями</a></div>
-<div class="poster"><div class="poster-icon">🌸</div><strong>Sen Çal Kapımı</strong><span>Место для постера сериала</span><span>2020 — 2021</span></div>
+<div class="poster"><img src="https://personaunesp.com.br/wp-content/uploads/2021/01/sck-1.png" alt="Промопостер сериала Sen Çal Kapımı" loading="eager"></div>
+</div></section>
+
+<section id="gallery"><div class="container">
+<h2 class="section-title">Мир <span class="accent">Sen Çal Kapımı</span></h2>
+<p class="section-subtitle">Постеры, герои и кадры из сериала</p>
+<div class="gallery-grid">
+<figure><img src="https://www.dizidoktoru.com/images/upload/Hande_Ercel.jpg" alt="Ханде Эрчел — Эда Йылдыз" loading="lazy"><figcaption>Ханде Эрчел — Эда Йылдыз</figcaption></figure>
+<figure><img src="https://www.dizidoktoru.com/images/upload/Kerem_Bursin.jpg" alt="Керем Бюрсин — Серкан Болат" loading="lazy"><figcaption>Керем Бюрсин — Серкан Болат</figcaption></figure>
+<figure><img src="https://nqg6bkpsnhen.merlincdn.net/Programlar/Diger/diger-resim-ff3aada5-dbf0-48c2-ae16-6bd8d1fa2ab7.jpg" alt="Промофото Эды" loading="lazy"><figcaption>Эда Йылдыз</figcaption></figure>
+<figure><img src="https://nqg6bkpsnhen.merlincdn.net/Programlar/Diger/diger-resim-f1c56503-1dc7-4bff-9f16-7ab427e52838.jpg" alt="Актёры сериала на финальной встрече" loading="lazy"><figcaption>Актёрский состав</figcaption></figure>
+<figure><img src="https://www.nowtv.com.tr/Programlar/Diger/diger-resim-84d9dcf9-0671-483e-9700-dcc093a98c34.jpg" alt="Кадр со съёмок в Анталье" loading="lazy"><figcaption>Съёмки в Анталье</figcaption></figure>
+<figure><img src="https://www.nowtv.com.tr/Programlar/Diger/diger-resim-676fae48-776e-4f80-97b3-3a1b99b81594.jpg" alt="Кадр со съёмок сериала" loading="lazy"><figcaption>За кадром сериала</figcaption></figure>
+</div><div class="note">Фотографии размещены по внешним ссылкам на страницы и фотоматериалы, посвящённые сериалу. Для надёжной загрузки на GitHub Pages можно позже сохранить изображения в папку images своего репозитория.</div>
 </div></section>
 
 <section id="about"><div class="container">
@@ -148,8 +161,8 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:28px
 <h2 class="section-title">Главные <span class="accent">герои</span></h2><p class="section-subtitle">Персонажи, которые создают историю Sen Çal Kapımı</p>
 <div class="filters"><button class="filter-btn active" data-season="all">Все герои</button><button class="filter-btn" data-season="1">Первый сезон</button><button class="filter-btn" data-season="2">Второй сезон</button></div>
 <div class="character-grid" id="characterGrid">
-<article class="character-card" data-seasons="1,2"><div class="character-photo">🌸</div><div class="character-info"><h3>Эда Йылдыз</h3><div class="actor-name">Ханде Эрчел</div><p>Флористка, студентка ландшафтной архитектуры, выросла без родителей, мечтательница, страстно любящая цветы.</p><div class="relations">Отношения: возлюбленная и жена Серкана, племянница Айфер, мама Кираз.</div><span class="season-label">1 и 2 сезоны</span></div></article>
-<article class="character-card" data-seasons="1,2"><div class="character-photo">🏙️</div><div class="character-info"><h3>Серкан Болат</h3><div class="actor-name">Керем Бюрсин</div><p>Богатый архитектор, глава Art Life, сдержанный, дисциплинированный и эмоционально закрытый.</p><div class="relations">Отношения: муж Эды, сын Айдан и Альптекина, отец Кираз.</div><span class="season-label">1 и 2 сезоны</span></div></article>
+<article class="character-card" data-seasons="1,2"><div class="character-photo"><img src="https://www.dizidoktoru.com/images/upload/Hande_Ercel.jpg" alt="Эда Йылдыз" loading="lazy"></div><div class="character-info"><h3>Эда Йылдыз</h3><div class="actor-name">Ханде Эрчел</div><p>Флористка, студентка ландшафтной архитектуры, выросла без родителей, мечтательница, страстно любящая цветы.</p><div class="relations">Отношения: возлюбленная и жена Серкана, племянница Айфер, мама Кираз.</div><span class="season-label">1 и 2 сезоны</span></div></article>
+<article class="character-card" data-seasons="1,2"><div class="character-photo"><img src="https://www.dizidoktoru.com/images/upload/Kerem_Bursin.jpg" alt="Серкан Болат" loading="lazy"></div><div class="character-info"><h3>Серкан Болат</h3><div class="actor-name">Керем Бюрсин</div><p>Богатый архитектор, глава Art Life, сдержанный, дисциплинированный и эмоционально закрытый.</p><div class="relations">Отношения: муж Эды, сын Айдан и Альптекина, отец Кираз.</div><span class="season-label">1 и 2 сезоны</span></div></article>
 <article class="character-card" data-seasons="1,2"><div class="character-photo">💎</div><div class="character-info"><h3>Айдан Болат</h3><div class="actor-name">Неслихан Йелдан</div><p>Мать Серкана, эксцентричная дама с тревожностью, недолюбливает Эду; переживает гибель сына.</p><div class="relations">Отношения: мать Серкана, свекровь Эды.</div><span class="season-label">1 и 2 сезоны</span></div></article>
 <article class="character-card" data-seasons="1,2"><div class="character-photo">🌷</div><div class="character-info"><h3>Айфер Йылдыз</h3><div class="actor-name">Эврим Доган</div><p>Тётя Эды, воспитавшая её после смерти родителей, держит цветочный магазин.</p><div class="relations">Отношения: тётя и опекун Эды.</div><span class="season-label">1 и 2 сезоны</span></div></article>
 <article class="character-card" data-seasons="1,2"><div class="character-photo">🤝</div><div class="character-info"><h3>Энгин Сезгин</h3><div class="actor-name">Аныл Ильтер</div><p>Лучший друг и партнёр Серкана.</p><div class="relations">Отношения: муж Пырыл, отец Джана.</div><span class="season-label">1 и 2 сезоны</span></div></article>
